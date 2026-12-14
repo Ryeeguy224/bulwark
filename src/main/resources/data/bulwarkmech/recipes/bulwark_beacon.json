@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " R ",
+  "IBI",
+  "III"
+ ],
+ "key": {
+  "R": {
+   "item": "minecraft:redstone_torch"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "B": {
+   "item": "minecraft:iron_block"
+  }
+ },
+ "result": {
+  "item": "bulwarkmech:bulwark_beacon"
+ }
+}
